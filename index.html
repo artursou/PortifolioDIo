@@ -28,15 +28,17 @@
 <body>
     <div class="main">
         <header class="header">
-            <img src="/asstes//img/imagemEu.png" alt="Foto do artur" class="photo"> 
+            <img src="/asstes//img/imagemEu.png" alt="Foto de perfil" id="profile.photo" class="photo"> 
             
-            <h1 class="title">Olá,<br> eu sou Artur Souza Santos</h1>
+            <h1 class="title">
+                Olá,<br> eu sou <span id="profile.name">Carregando...</span>
+            </h1>
 
             <div class="information">
-                <p class="job">Junio developer</p>
-                <p class="location">Palmas - Tocantins BR</p>
-                <p class="phone"><a href="tel:63992015605">63 992015605</a></p>
-                <p class="email"><a href="mailto:artursousantos@gmail.com">artursousantos@gmail.com</a></p>
+                <p class="job" id="profile.job">Carregando...</p>
+                <p class="location" id="profile.location">Carregando...</p>
+                <p class="phone"><a href="tel:63992015605" id="profile.phone">Carregando...</a></p>
+                <p class="email"><a href="mailto:artursousantos@gmail.com" id="profile.email">Carregando...</a></p>
             </div>
         </header>
 
@@ -96,7 +98,7 @@
             </div>
         </section>
 
-        <section class="acordeon open">
+        <section class="acordeon">
             <button class="trigger" type="button">
                     Skills
             </button>
@@ -123,12 +125,10 @@
 
                     <section class="personal">
                         <h3>Habilidades Profissionais:</h3>
-                        <ul >
-                            <li>Liderança</li>
-                            <li>Comunicação</li>
-                            <li>Organização</li>
-                            <li>Trabalho em equipe</li>
-                            <li>Flexibilidade</li>
+                        <ul id="profile.skills.softSkills">
+                            <li>Carregando...</li>
+                            <li>Carregando...</li>
+                            <li>Carregando...</li>
                         </ul>
                     </section>
                 </div>
@@ -139,5 +139,9 @@
     
 
     <script src="/asstes/js/acordeon.js"></script>
+    <script src="/asstes/js/api.js"></script>
+    <script src="/asstes/js/main.js"></script>
+
+
 </body>
 </html>
