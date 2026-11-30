@@ -58,19 +58,19 @@
   ],
   "professionalExperience": [
     {
-      "name": "Arquiteto de software / S3 BANK",
-      "period": "2022 - até o momento",
-      "description": "É um prazer trabalhar ao lado de tantos profissionais excepcionais e construir tantas inovações de mercado."
+      "name": "Engenheiro de Software / Freelancer",
+      "period": "2025 - até o momento",
+      "description": "Desenvolvimento de aplicações web, plataformas de inteligência de mercado, integrações de APIs e soluções utilizando inteligência artificial."
     },
     {
-      "name": "Software Engineering Lead / DIO",
+      "name": "Suporte Técnico / Pronto Fibra",
+      "period": "2025 - até o momento",
+      "description": "Suporte técnico especializado, diagnóstico e resolução de problemas de conectividade e infraestrutura de redes."
+    },
+    {
+      "name": "Estagiário de Tecnologia da Informação / Setor Público",
       "period": "2021 - 2022",
-      "description": "Foi um grande prazer fazer parte deste time fantástico e poder contribuir com a transformação de tantas vidas."
-    },
-    {
-      "name": "CEO / Brain Machine",
-      "period": "2016 - 2021",
-      "description": "Anos incríveis ao lado de pessoas maravilhosas ajudando muitas empresas por todo o mundo."
+      "description": "Atuação em suporte técnico, manutenção de computadores, infraestrutura de redes e resolução de problemas tecnológicos."
     }
   ]
 }
